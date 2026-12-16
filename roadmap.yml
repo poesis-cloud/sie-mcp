@@ -1,5 +1,5 @@
 scope: product
-name: SIE MCP
+name: SIE MCP Server
 milestones:
   - version: v0.1.0
     current: true
